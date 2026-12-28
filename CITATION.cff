@@ -1,5 +1,9 @@
 cff-version: 1.2.0
-message: "Draft citation pending author confirmation."
+message: "Please cite this edition and identify the revision you used."
 title: "GSD Evidence"
 authors:
   - name: "Trevor"
+repository-code: "https://github.com/sirlordofderp/gsd-evidence"
+license:
+  - Apache-2.0
+  - CC-BY-4.0

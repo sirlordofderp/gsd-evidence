@@ -1,4 +1,4 @@
-## Review draft · 27 December 2026
+## Research edition · 27 December 2026
 
 Trevor originated the research. Dots and six AI research agents assisted with development and review. Codex prepared this edition and its replay scripts. No independent replication is claimed.
 

@@ -1,6 +1,6 @@
 # Cycle 2 · How much must a system remember to answer the next question?
 
-**Research plan · 12 December 2026 · Private**
+**Historical research plan · 12 December 2026**
 
 [Four-paper reading memo](06-tensor-reading.md) · [Worked example and replay](07-cut-example.md) · [Research agenda](../HYPOTHESES-2026-12-12.md)
 
@@ -96,4 +96,4 @@ First find a demonstration transcript and partial target where the grid forces a
 
 A first paper could establish a sharp, explicitly constructed memory bound for a class of deductions or a rigorous limit on what a tensor invariant can predict. A stronger step would predict a new deduction or resource threshold on an independently specified domain using one unchanged procedure at a fully accounted cost. A theorem about a universal cognitive floor would still require an independent definition of general capability, justified admissible transformations and a lower bound across a defensible class of systems. No result here selects a universal energy, optimal geometry or unique mind.
 
-**First task on resumption.** Check the prior art for T1 and try to construct a counterexample with just two histories, including the empty-question case. Implement the direct continuation oracle without using the signature formula. Lock its interface before writing the optimized method. Keep the repository private when updating the public research site.
+**First task on resumption.** Check the prior art for T1 and try to construct a counterexample with just two histories, including the empty-question case. Implement the direct continuation oracle without using the signature formula. Lock its interface before writing the optimized method.

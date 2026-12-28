@@ -19,4 +19,4 @@ This edition separates an exhaustive finite counterexample, a short proof about 
 
 The registry for the first investigations retains its own numbering. Consult the current ledger for the status of UCFH. Historical formal checks count declarations including helpers. They do not measure the number of independent discoveries.
 
-This private research edition is separate from the Thoth application. See [provenance](PROVENANCE.md) and [license coverage](LICENSES/STATUS.md).
+This research edition accompanies the [Thoth mathematical notebook](https://github.com/sirlordofderp/thoth). See [provenance](PROVENANCE.md) and [license coverage](LICENSES/STATUS.md).
