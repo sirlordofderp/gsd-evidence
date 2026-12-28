@@ -1,0 +1,49 @@
+name: Verify
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ['4.8.0', '4.36.0', experiments]
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.15'
+      - name: Install pinned elan
+        if: matrix.lane != 'experiments'
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tar.gz
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz" | sha256sum -c -
+          tar xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - if: matrix.lane != 'experiments'
+        run: elan default leanprover/lean4:v${{ matrix.lane }}
+      - if: matrix.lane != 'experiments'
+        run: ELAN_TOOLCHAIN=leanprover/lean4:v${{ matrix.lane }} python -IB ci/check.py ${{ matrix.lane }}
+      - if: matrix.lane == 'experiments'
+        run: |
+          python -IB ci/check.py experiments
+          python -IB ci/map.py
+      - name: Full historical replay on manual dispatch
+        if: github.event_name == 'workflow_dispatch' && matrix.lane == '4.8.0'
+        run: |
+          cd "$RUNNER_TEMP"
+          git init mathlib
+          cd mathlib
+          git fetch --depth=1 https://github.com/leanprover-community/mathlib4.git b5eba595428809e96f3ed113bc7ba776c5f801ac
+          git checkout --detach FETCH_HEAD
+          lake exe cache get
+          lake env python -IB "$GITHUB_WORKSPACE/field/verify.py" --replay

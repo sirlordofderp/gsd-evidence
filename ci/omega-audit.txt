@@ -1,0 +1,50 @@
+Rows
+'Resource.increasing' depends on axioms: [propext, Quot.sound]
+'Resource.least' depends on axioms: [propext, Quot.sound]
+'Resource.obstruction' depends on axioms: [propext, Quot.sound]
+'Resource.doubling' depends on axioms: [propext, Quot.sound]
+
+Observation
+'Observation.lawful' depends on axioms: [propext]
+'Observation.coarsest' does not depend on any axioms
+'Observation.nested' does not depend on any axioms
+'Observation.retain' does not depend on any axioms
+'Observation.sufficient' does not depend on any axioms
+'Observation.shift' does not depend on any axioms
+'Lift.words' depends on axioms: [propext, Quot.sound]
+
+Deadlines
+'Deadline.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deadline.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Active
+'Resource.stabilizes' depends on axioms: [propext, choice, Quot.sound]
+'Resource.necessarySafe' depends on axioms: [propext, choice, Quot.sound]
+'Resource.sufficientSafe' depends on axioms: [propext, choice, Quot.sound]
+
+Contracts
+'Sharing.independent' depends on axioms: [propext]
+'Sharing.sharing' depends on axioms: [propext, Quot.sound]
+'Sharing.margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharing.extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharing.growth' depends on axioms: [propext, Quot.sound]
+'Return.congruent' depends on axioms: [propext, Quot.sound]
+'Return.factor' depends on axioms: [propext]
+'Moments.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.covTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.tetrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Moments.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Testing.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Testing.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Linear
+'Envelope.iterate' depends on axioms: [propext, Quot.sound]
+'Envelope.total' depends on axioms: [propext, Quot.sound]
+'Envelope.shared' depends on axioms: [propext, Quot.sound]
+
+Transport
+'Transport.propagate' does not depend on any axioms
+'Transport.fiber' does not depend on any axioms
+
+Realization
+'Lift.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -18,3 +18,22 @@ Expect the axiom report for UCFH.Observation.closed to list no axioms. Assume a 
 ## A question to challenge
 
 Which placements of observations preserve all distinctions for larger squares? A challenge should give the order, mask, symbol conventions, code version, command and either a colliding pair or a reproducible count.
+
+## Automated verification
+
+Run these from the repository root with Python 3.15. On Linux use separate shells or the per-command elan overrides shown below. Install each toolchain with elan first. On Windows set $env:ELAN_TOOLCHAIN to the corresponding value before each proof command.
+
+    python -IB ci/check.py experiments
+    python -IB ci/map.py
+    ELAN_TOOLCHAIN=leanprover/lean4:v4.8.0 python -IB ci/check.py 4.8.0
+    ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python -IB ci/check.py 4.36.0
+
+| Push and pull request job | What fails the check |
+| --- | --- |
+| Experiments | Changed mask counts, incorrect first separating cut at dimensions 2 through 5, field integrity failure or stale map |
+| 4.8.0 | Version mismatch or a difference in the five Operational declaration audits |
+| 4.36.0 | Version mismatch, failed build, changed standalone observation, library or Omega axiom reports |
+
+The map links to declaration lines. After moving source, inspect the result of `python -IB ci/map.py --write`. This checks references and coverage. The mathematical relevance of a link still requires review.
+
+The [Verify workflow](.github/workflows/verify.yml) runs each job on its own runner. Manual workflow dispatch also requests all 550 historical modules using [the pinned Mathlib checkout](field/README.md) and its build cache. This longer path depends on historical dependencies being available. Integrity alone checks the catalog and hashes. It cannot establish successful compilation. No CI result upgrades a scoped argument to a proof of a universal hypothesis.
