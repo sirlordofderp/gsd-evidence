@@ -1,5 +1,7 @@
 # Generative Structural Dynamics · Evidence preview
 
+[Apache 2.0 for code and Lean proofs](LICENSE) · [CC BY 4.0 for research writing](LICENSES/CC-BY-4.0.txt) · [Scope and exclusions](LICENSES/STATUS.md)
+
 What can an observer recover from incomplete information? Start with a four-by-four Latin square. Every row and column uses each symbol once. Reveal ten fixed cells and hide six. Moving the holes can change whether the observations determine the whole square.
 
 [Replay the experiment and proof](REPRODUCE.md) · [Explore the 23 original questions](CLAIMS.md) · [Machine-readable index](claims.json)
@@ -17,4 +19,4 @@ This edition separates an exhaustive finite counterexample, a short proof about 
 
 The registry for the first investigations retains its own numbering. Consult the current ledger for the status of UCFH. Historical formal checks count declarations including helpers. They do not measure the number of independent discoveries.
 
-This private research edition is separate from the Thoth application. See [provenance](PROVENANCE.md) and [distribution status](LICENSES/STATUS.md).
+This private research edition is separate from the Thoth application. See [provenance](PROVENANCE.md) and [license coverage](LICENSES/STATUS.md).
