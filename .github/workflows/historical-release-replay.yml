@@ -1,0 +1,38 @@
+name: Historical release replay
+on:
+  push:
+    branches: ['verification/gsd-full-replay-2026-12-27']
+    paths: ['.github/workflows/historical-release-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: 'f94265d5e6a8b8bdb62b5ae6519e74fa21d91e40'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.15'
+      - name: Install pinned elan
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tar.gz
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz" | sha256sum -c -
+          tar xzf elan.tar.gz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: elan default leanprover/lean4:v4.8.0
+      - name: Full historical replay of public release
+        run: |
+          test "$(git rev-parse HEAD)" = "f94265d5e6a8b8bdb62b5ae6519e74fa21d91e40"
+          cd "$RUNNER_TEMP"
+          git init mathlib
+          cd mathlib
+          git fetch --depth=1 https://github.com/leanprover-community/mathlib4.git b5eba595428809e96f3ed113bc7ba776c5f801ac
+          git checkout --detach FETCH_HEAD
+          lake exe cache get
+          lake env python -IB "$GITHUB_WORKSPACE/field/verify.py" --replay
