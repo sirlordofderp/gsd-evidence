@@ -1,0 +1,11 @@
+{
+  "linear_feasibility_checks": 786,
+  "proper_feasible": 168,
+  "full_infeasible": 12,
+  "sizes": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

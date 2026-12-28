@@ -1,0 +1,186 @@
+[
+  {
+    "original": "H1",
+    "unrestricted": "OPEN",
+    "assessment": "AH1",
+    "scope": "Canonical finite observable geometry under full declared behavior and distances, not internal ontology.",
+    "title": "H1. Universal cognitive geometry",
+    "statement": "General cognition possesses an underlying mathematical geometry independent of its physical implementation."
+  },
+  {
+    "original": "H2",
+    "unrestricted": "OPEN",
+    "assessment": "Pending",
+    "scope": "Objective invariants for fixed contracts exist; discovery versus invention is not established.",
+    "title": "H2. Discovery rather than invention",
+    "statement": "Intelligence is a discoverable mathematical phenomenon rather than an arbitrary human invention."
+  },
+  {
+    "original": "H3",
+    "unrestricted": "OPEN",
+    "assessment": "AH3",
+    "scope": "Attainable cost minimum in a predeclared class; physical or cognitive energy not inferred.",
+    "title": "H3. Minimum-energy ground state",
+    "statement": "Cognition possesses a fundamental ground state that minimizes some definable energy or structural cost function."
+  },
+  {
+    "original": "H4",
+    "unrestricted": "OPEN",
+    "assessment": "AH4",
+    "scope": "Mathematical construction of prescribed finite behavior; no claim about constructing general cognition.",
+    "title": "H4. Deterministic construction",
+    "statement": "It is possible to construct this underlying cognitive structure directly through mathematics, without conventional stochastic training."
+  },
+  {
+    "original": "H5",
+    "unrestricted": "OPEN",
+    "assessment": "AH5",
+    "scope": "Conditional finite relation between retained and recovered information; costs and identifiability matter.",
+    "title": "H5. Equational scaling",
+    "statement": "Cognitive capability can be scaled through mathematical relationships rather than exclusively through additional parameters and training data."
+  },
+  {
+    "original": "H6",
+    "unrestricted": "OPEN",
+    "assessment": "Pending",
+    "scope": "Observable geometry and persistence can be distinguished, but no independent cognitive geometry or measured approach to it.",
+    "title": "H6. Training as transformation",
+    "statement": "Training transforms an initially unstructured system toward an underlying cognitive geometry."
+  },
+  {
+    "original": "H7",
+    "unrestricted": "OPEN",
+    "assessment": "AH7",
+    "scope": "Distinguish premises and consequences; shared-label compatibility can constrain joint semantics.",
+    "title": "H7. Knowledge versus cognition",
+    "statement": "The ability to reason is fundamentally separable from the information a system possesses."
+  },
+  {
+    "original": "H8",
+    "unrestricted": "OPEN",
+    "assessment": "T8",
+    "scope": "Exact finite deterministic target inevitability under stated fairness, sharp bounded-fair deadline; possible arrival is not guaranteed arrival.",
+    "title": "H8. Mathematical inevitability",
+    "statement": "Under appropriate mathematical conditions, cognitive structures emerge as a necessary consequence rather than an accidental occurrence."
+  },
+  {
+    "original": "H9",
+    "unrestricted": "OPEN",
+    "assessment": "AH9",
+    "scope": "Canonical minimal predictive quotient under fixed contract, not unique optimal architecture from cost alone.",
+    "title": "H9. Unique ground state",
+    "statement": "There exists one fundamental optimal cognitive ground state."
+  },
+  {
+    "original": "H10",
+    "unrestricted": "OPEN",
+    "assessment": "AH10",
+    "scope": "Measure observation and representation scale under a fixed contract; hidden size and predictive geometry differ.",
+    "title": "H10. Scale-dependent geometry",
+    "statement": "The expression and complexity of cognitive geometry change predictably as the system scales."
+  },
+  {
+    "original": "H11",
+    "unrestricted": "OPEN",
+    "assessment": "AH11",
+    "scope": "Conditional finite resource/cardinality floor, not universal cognition threshold.",
+    "title": "H11. Minimum cognitive threshold",
+    "statement": "There exists a mathematically identifiable minimum level of structural complexity necessary for general cognition."
+  },
+  {
+    "original": "H12",
+    "unrestricted": "OPEN",
+    "assessment": "AH12",
+    "scope": "Calibrated expected drift yields elapsed-time bounds; proximity alone does not order time. No actual training claim.",
+    "title": "H12. Diminishing training requirements",
+    "statement": "As a system approaches the fundamental cognitive structure, the training necessary to establish reasoning capabilities decreases."
+  },
+  {
+    "original": "H13",
+    "unrestricted": "OPEN",
+    "assessment": "AH13",
+    "scope": "Structural finite abstraction defined by stable equivalence and declared readout; depends on task.",
+    "title": "H13. Intrinsic abstraction",
+    "statement": "Abstraction is an inherent property of the underlying cognitive structure rather than an exclusively learned behavior."
+  },
+  {
+    "original": "H14",
+    "unrestricted": "OPEN",
+    "assessment": "Pending",
+    "scope": "Existing mathematics and behavior supply no consciousness measure or validated connection.",
+    "title": "H14. Cognition and consciousness",
+    "statement": "Consciousness may have an intrinsic mathematical relationship with sufficiently developed cognitive geometry."
+  },
+  {
+    "original": "H15",
+    "unrestricted": "OPEN",
+    "assessment": "T15",
+    "scope": "Canonical minimal joint behavioral-metric realization and exact robust dynamic common-geometry feasibility under stated finite contract.",
+    "title": "H15. Uniqueness up to transformation",
+    "statement": "Apparently different optimal cognitive structures are mathematically equivalent under appropriate transformations."
+  },
+  {
+    "original": "H16",
+    "unrestricted": "OPEN",
+    "assessment": "T16",
+    "scope": "Structural versus exact-resource feasibility under specified finite group actions and support; arithmetic periods/holes.",
+    "title": "H16. Structural versus computational limits",
+    "statement": "Cognitive limitations arise from both underlying structural constraints and available computational resources, which can be distinguished mathematically."
+  },
+  {
+    "original": "H17",
+    "unrestricted": "OPEN",
+    "assessment": "Pending",
+    "scope": "Historical provenance only; supervised or supplied changes do not establish independently originated structural improvement.",
+    "title": "H17. Recursive self-improvement",
+    "statement": "A sufficiently developed cognitive structure can reason about and improve its own structure."
+  },
+  {
+    "original": "H18",
+    "unrestricted": "OPEN",
+    "assessment": "AH18",
+    "scope": "Formal entailment under supplied assumptions versus independent factual acquisition.",
+    "title": "H18. Knowledge without external information",
+    "statement": "A cognitive system can independently derive mathematical and logical truths without being explicitly taught those truths."
+  },
+  {
+    "original": "H19",
+    "unrestricted": "OPEN",
+    "assessment": "AH19",
+    "scope": "Compatible independently specified objectives may have joint optimizer; not universal cognitive optimality.",
+    "title": "H19. Universal optimality",
+    "statement": "A fundamental cognitive structure can achieve general cognitive optimality under an appropriately defined objective, rather than being optimized exclusively for individual tasks."
+  },
+  {
+    "original": "H20",
+    "unrestricted": "OPEN",
+    "assessment": "AH20",
+    "scope": "Invariant selection constrained by symmetry; goals and preferences not inferred from structural symmetry.",
+    "title": "H20. Behavioral neutrality",
+    "statement": "The fundamental structure of intelligence does not inherently prescribe particular goals, values, personalities, or moral behaviors."
+  },
+  {
+    "original": "H21",
+    "unrestricted": "OPEN",
+    "assessment": "T21",
+    "scope": "Continuous finite decision risk versus discontinuous exact distinctions; sharp calibrated support bounds, not universal capability scaling.",
+    "title": "H21. Continuity above the threshold",
+    "statement": "Once the minimum cognitive threshold is crossed, cognitive capabilities can develop continuously through structural scaling."
+  },
+  {
+    "original": "H22",
+    "unrestricted": "OPEN",
+    "assessment": "Pending",
+    "scope": "Restricted representational overlap is compatible with many explanations, not evidence of one universal target.",
+    "title": "H22. Training as approximate discovery",
+    "statement": "Existing machine learning techniques indirectly approximate the universal cognitive structure through numerical optimization."
+  },
+  {
+    "original": "H23",
+    "unrestricted": "OPEN",
+    "assessment": "AH23",
+    "scope": "Common lossless relabeling preserves finite semantics; independent shared-label alignment can alter entailments.",
+    "title": "H23. Independent communication research",
+    "statement": "Communication with a fundamentally intelligent structure can be studied separately from the mathematical construction of that structure."
+  }
+]

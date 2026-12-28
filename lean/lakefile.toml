@@ -1,0 +1,5 @@
+name = "ucfh"
+defaultTargets = ["UCFH"]
+
+[[lean_lib]]
+name = "UCFH"
